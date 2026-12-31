@@ -1,0 +1,13 @@
+<mujoco>
+  <visual> <headlight ambient="0.42 0.42 0.42" diffuse="0.18 0.18 0.18" specular="0 0 0"/> <global offwidth="1920" offheight="1080"/> <quality shadowsize="4096"/> </visual>
+  <asset>
+    <texture name="sky" type="skybox" builtin="gradient" rgb1="0.80 0.86 0.93" rgb2="0.55 0.64 0.76" width="256" height="1536"/>
+    <texture name="wood" type="2d" file="../furniture/floor.png"/>
+    <material name="wood" texture="wood" texrepeat="0.33 0.33" texuniform="true"/>
+  </asset>
+  <worldbody>
+    <light directional="true" pos="2 -3 7" dir="-0.35 0.45 -1" diffuse="0.7 0.67 0.6"/>
+    <geom type="plane" size="4 3 0.1" material="wood"/>
+    <geom type="box" pos="1 0 0.25" size="0.25 0.25 0.25" rgba="0.86 0.12 0.12 1"/>
+  </worldbody>
+</mujoco>
